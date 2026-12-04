@@ -2,24 +2,24 @@
   "broken": false,
   "stores": {
     "Brea Mall|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-03 09:12 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "Brea Mall"
     },
     "Brea Mall|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-03 09:12 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "Brea Mall"
     },
     "Carlsbad|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 06:58 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "Carlsbad"
     },
     "Carlsbad|MK1H4LL/A": {
@@ -30,17 +30,17 @@
       "store": "Carlsbad"
     },
     "El Paseo Village|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 06:58 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "El Paseo Village"
     },
     "El Paseo Village|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-04 06:58 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "El Paseo Village"
     },
     "Fashion Island|MK1F4LL/A": {
@@ -65,17 +65,17 @@
       "store": "Fashion Valley"
     },
     "Fashion Valley|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-11-02 22:52 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "Fashion Valley"
     },
     "Irvine Spectrum Center|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 15:49 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "Irvine Spectrum Center"
     },
     "Irvine Spectrum Center|MK1H4LL/A": {
@@ -86,10 +86,10 @@
       "store": "Irvine Spectrum Center"
     },
     "Mission Viejo|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 06:58 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "Mission Viejo"
     },
     "Mission Viejo|MK1H4LL/A": {
@@ -107,10 +107,10 @@
       "store": "Otay Ranch"
     },
     "Otay Ranch|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-11-02 22:52 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "Otay Ranch"
     },
     "Promenade Temecula|MK1F4LL/A": {
@@ -128,17 +128,17 @@
       "store": "Promenade Temecula"
     },
     "UTC|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 06:58 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "UTC"
     },
     "UTC|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-11-02 22:52 UTC",
+      "since": "2026-12-04 22:48 UTC",
       "store": "UTC"
     }
   }
