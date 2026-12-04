@@ -3,7 +3,7 @@
   "stores": {
     "Brea Mall|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-03 09:12 UTC",
       "store": "Brea Mall"
@@ -16,10 +16,10 @@
       "store": "Brea Mall"
     },
     "Carlsbad|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-11-29 01:27 UTC",
+      "since": "2026-12-04 06:58 UTC",
       "store": "Carlsbad"
     },
     "Carlsbad|MK1H4LL/A": {
@@ -29,11 +29,25 @@
       "since": "2026-11-02 22:52 UTC",
       "store": "Carlsbad"
     },
-    "Fashion Valley|MK1F4LL/A": {
+    "El Paseo Village|MK1F4LL/A": {
+      "available": true,
+      "detail": "Available Tomorrow",
+      "item": "iPhone Duo Night Sky 256GB",
+      "since": "2026-12-04 06:58 UTC",
+      "store": "El Paseo Village"
+    },
+    "El Paseo Village|MK1H4LL/A": {
       "available": false,
       "detail": "Currently unavailable",
+      "item": "iPhone Duo Night Sky 512GB",
+      "since": "2026-12-04 06:58 UTC",
+      "store": "El Paseo Village"
+    },
+    "Fashion Valley|MK1F4LL/A": {
+      "available": true,
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-11-26 02:50 UTC",
+      "since": "2026-12-04 06:58 UTC",
       "store": "Fashion Valley"
     },
     "Fashion Valley|MK1H4LL/A": {
@@ -58,10 +72,10 @@
       "store": "Irvine Spectrum Center"
     },
     "Mission Viejo|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-11-02 22:52 UTC",
+      "since": "2026-12-04 06:58 UTC",
       "store": "Mission Viejo"
     },
     "Mission Viejo|MK1H4LL/A": {
@@ -72,10 +86,10 @@
       "store": "Mission Viejo"
     },
     "Otay Ranch|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-11-29 01:27 UTC",
+      "since": "2026-12-04 06:58 UTC",
       "store": "Otay Ranch"
     },
     "Otay Ranch|MK1H4LL/A": {
@@ -86,10 +100,10 @@
       "store": "Otay Ranch"
     },
     "Promenade Temecula|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-03 09:12 UTC",
+      "since": "2026-12-04 06:58 UTC",
       "store": "Promenade Temecula"
     },
     "Promenade Temecula|MK1H4LL/A": {
@@ -101,7 +115,7 @@
     },
     "South Coast Plaza|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-03 09:12 UTC",
       "store": "South Coast Plaza"
@@ -114,10 +128,10 @@
       "store": "South Coast Plaza"
     },
     "UTC|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-11-02 22:52 UTC",
+      "since": "2026-12-04 06:58 UTC",
       "store": "UTC"
     },
     "UTC|MK1H4LL/A": {
@@ -126,20 +140,6 @@
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-11-02 22:52 UTC",
       "store": "UTC"
-    },
-    "Victoria Gardens|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
-      "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-03 09:12 UTC",
-      "store": "Victoria Gardens"
-    },
-    "Victoria Gardens|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
-      "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-03 09:12 UTC",
-      "store": "Victoria Gardens"
     }
   }
 }
