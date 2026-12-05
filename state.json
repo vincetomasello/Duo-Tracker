@@ -10,7 +10,7 @@
     },
     "Brea Mall|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-04 22:48 UTC",
       "store": "Brea Mall"
@@ -38,7 +38,7 @@
     },
     "El Paseo Village|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-04 22:48 UTC",
       "store": "El Paseo Village"
@@ -51,22 +51,22 @@
       "store": "Fashion Island"
     },
     "Fashion Island|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Tomorrow",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-05 03:54 UTC",
+      "since": "2026-12-05 12:56 UTC",
       "store": "Fashion Island"
     },
     "Fashion Valley|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-04 06:58 UTC",
       "store": "Fashion Valley"
     },
     "Fashion Valley|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-04 22:48 UTC",
       "store": "Fashion Valley"
@@ -80,7 +80,7 @@
     },
     "Irvine Spectrum Center|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-05 03:54 UTC",
       "store": "Irvine Spectrum Center"
@@ -101,14 +101,14 @@
     },
     "Otay Ranch|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-04 06:58 UTC",
       "store": "Otay Ranch"
     },
     "Otay Ranch|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-04 22:48 UTC",
       "store": "Otay Ranch"
