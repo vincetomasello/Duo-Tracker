@@ -2,10 +2,10 @@
   "broken": false,
   "stores": {
     "Brea Mall|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-05 21:12 UTC",
+      "since": "2026-12-06 02:22 UTC",
       "store": "Brea Mall"
     },
     "Brea Mall|MK1H4LL/A": {
@@ -51,17 +51,17 @@
       "store": "Fashion Valley"
     },
     "Fashion Valley|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-05 21:12 UTC",
+      "since": "2026-12-06 02:22 UTC",
       "store": "Fashion Valley"
     },
     "Irvine Spectrum Center|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 22:48 UTC",
+      "since": "2026-12-06 02:22 UTC",
       "store": "Irvine Spectrum Center"
     },
     "Irvine Spectrum Center|MK1H4LL/A": {
@@ -93,10 +93,10 @@
       "store": "Otay Ranch"
     },
     "Otay Ranch|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-04 22:48 UTC",
+      "since": "2026-12-06 02:22 UTC",
       "store": "Otay Ranch"
     },
     "Promenade Temecula|MK1F4LL/A": {
@@ -121,17 +121,17 @@
       "store": "South Coast Plaza"
     },
     "South Coast Plaza|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-05 21:12 UTC",
+      "since": "2026-12-06 02:22 UTC",
       "store": "South Coast Plaza"
     },
     "UTC|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 22:48 UTC",
+      "since": "2026-12-06 02:22 UTC",
       "store": "UTC"
     },
     "UTC|MK1H4LL/A": {
