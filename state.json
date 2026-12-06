@@ -86,10 +86,10 @@
       "store": "Otay Ranch"
     },
     "Promenade Temecula|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-05 21:12 UTC",
+      "since": "2026-12-06 18:53 UTC",
       "store": "Promenade Temecula"
     },
     "Promenade Temecula|MK1H4LL/A": {
@@ -135,10 +135,10 @@
       "store": "Victoria Gardens"
     },
     "Victoria Gardens|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-06 10:40 UTC",
+      "since": "2026-12-06 18:53 UTC",
       "store": "Victoria Gardens"
     }
   }
