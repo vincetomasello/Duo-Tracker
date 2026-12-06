@@ -29,20 +29,6 @@
       "since": "2026-11-02 22:52 UTC",
       "store": "Carlsbad"
     },
-    "Fashion Island|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
-      "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 15:49 UTC",
-      "store": "Fashion Island"
-    },
-    "Fashion Island|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
-      "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-05 12:56 UTC",
-      "store": "Fashion Island"
-    },
     "Fashion Valley|MK1F4LL/A": {
       "available": true,
       "detail": "Available Today",
@@ -140,6 +126,20 @@
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-05 03:54 UTC",
       "store": "UTC"
+    },
+    "Victoria Gardens|MK1F4LL/A": {
+      "available": true,
+      "detail": "Available Today",
+      "item": "iPhone Duo Night Sky 256GB",
+      "since": "2026-12-06 10:40 UTC",
+      "store": "Victoria Gardens"
+    },
+    "Victoria Gardens|MK1H4LL/A": {
+      "available": false,
+      "detail": "Currently unavailable",
+      "item": "iPhone Duo Night Sky 512GB",
+      "since": "2026-12-06 10:40 UTC",
+      "store": "Victoria Gardens"
     }
   }
 }
