@@ -1,6 +1,20 @@
 {
   "broken": false,
   "stores": {
+    "Brea Mall|MK1F4LL/A": {
+      "available": true,
+      "detail": "Available Today",
+      "item": "iPhone Duo Night Sky 256GB",
+      "since": "2026-12-07 23:11 UTC",
+      "store": "Brea Mall"
+    },
+    "Brea Mall|MK1H4LL/A": {
+      "available": true,
+      "detail": "Available Today",
+      "item": "iPhone Duo Night Sky 512GB",
+      "since": "2026-12-07 23:11 UTC",
+      "store": "Brea Mall"
+    },
     "Carlsbad|MK1F4LL/A": {
       "available": false,
       "detail": "Currently unavailable",
@@ -14,20 +28,6 @@
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-11-02 22:52 UTC",
       "store": "Carlsbad"
-    },
-    "Fashion Island|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
-      "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-07 00:54 UTC",
-      "store": "Fashion Island"
-    },
-    "Fashion Island|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
-      "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-07 00:54 UTC",
-      "store": "Fashion Island"
     },
     "Fashion Valley|MK1F4LL/A": {
       "available": true,
@@ -79,10 +79,10 @@
       "store": "Otay Ranch"
     },
     "Otay Ranch|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-06 02:22 UTC",
+      "since": "2026-12-07 23:11 UTC",
       "store": "Otay Ranch"
     },
     "Promenade Temecula|MK1F4LL/A": {
@@ -93,24 +93,24 @@
       "store": "Promenade Temecula"
     },
     "Promenade Temecula|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-11-02 22:52 UTC",
+      "since": "2026-12-07 23:11 UTC",
       "store": "Promenade Temecula"
     },
     "South Coast Plaza|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-05 21:12 UTC",
+      "since": "2026-12-07 23:11 UTC",
       "store": "South Coast Plaza"
     },
     "South Coast Plaza|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-07 00:54 UTC",
+      "since": "2026-12-07 23:11 UTC",
       "store": "South Coast Plaza"
     },
     "UTC|MK1F4LL/A": {
@@ -121,17 +121,17 @@
       "store": "UTC"
     },
     "UTC|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-05 03:54 UTC",
+      "since": "2026-12-07 23:11 UTC",
       "store": "UTC"
     },
     "Victoria Gardens|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-07 00:54 UTC",
+      "since": "2026-12-07 23:11 UTC",
       "store": "Victoria Gardens"
     },
     "Victoria Gardens|MK1H4LL/A": {
