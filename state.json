@@ -31,16 +31,16 @@
     },
     "Fashion Valley|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-04 06:58 UTC",
       "store": "Fashion Valley"
     },
     "Fashion Valley|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Tomorrow",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-06 02:22 UTC",
+      "since": "2026-12-07 09:28 UTC",
       "store": "Fashion Valley"
     },
     "Irvine Spectrum Center|MK1F4LL/A": {
@@ -73,7 +73,7 @@
     },
     "Otay Ranch|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-04 06:58 UTC",
       "store": "Otay Ranch"
@@ -136,7 +136,7 @@
     },
     "Victoria Gardens|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-06 18:53 UTC",
       "store": "Victoria Gardens"
