@@ -9,10 +9,10 @@
       "store": "Carlsbad"
     },
     "Carlsbad|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Tomorrow",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-09 05:01 UTC",
+      "since": "2026-12-09 18:50 UTC",
       "store": "Carlsbad"
     },
     "Fashion Island|MK1F4LL/A": {
@@ -93,10 +93,10 @@
       "store": "Promenade Temecula"
     },
     "Promenade Temecula|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Tomorrow",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-09 05:01 UTC",
+      "since": "2026-12-09 18:50 UTC",
       "store": "Promenade Temecula"
     },
     "South Coast Plaza|MK1F4LL/A": {
@@ -136,7 +136,7 @@
     },
     "Victoria Gardens|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-06 18:53 UTC",
       "store": "Victoria Gardens"
