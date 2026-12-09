@@ -9,25 +9,11 @@
       "store": "Carlsbad"
     },
     "Carlsbad|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
-      "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-11-02 22:52 UTC",
-      "store": "Carlsbad"
-    },
-    "El Paseo Village|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
-      "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-08 20:34 UTC",
-      "store": "El Paseo Village"
-    },
-    "El Paseo Village|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-08 20:34 UTC",
-      "store": "El Paseo Village"
+      "since": "2026-12-09 05:01 UTC",
+      "store": "Carlsbad"
     },
     "Fashion Island|MK1F4LL/A": {
       "available": false,
@@ -107,11 +93,25 @@
       "store": "Promenade Temecula"
     },
     "Promenade Temecula|MK1H4LL/A": {
+      "available": true,
+      "detail": "Available Tomorrow",
+      "item": "iPhone Duo Night Sky 512GB",
+      "since": "2026-12-09 05:01 UTC",
+      "store": "Promenade Temecula"
+    },
+    "South Coast Plaza|MK1F4LL/A": {
+      "available": false,
+      "detail": "Currently unavailable",
+      "item": "iPhone Duo Night Sky 256GB",
+      "since": "2026-12-09 05:01 UTC",
+      "store": "South Coast Plaza"
+    },
+    "South Coast Plaza|MK1H4LL/A": {
       "available": false,
       "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-08 08:15 UTC",
-      "store": "Promenade Temecula"
+      "since": "2026-12-09 05:01 UTC",
+      "store": "South Coast Plaza"
     },
     "UTC|MK1F4LL/A": {
       "available": false,
@@ -136,7 +136,7 @@
     },
     "Victoria Gardens|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-06 18:53 UTC",
       "store": "Victoria Gardens"
