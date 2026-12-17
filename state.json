@@ -30,10 +30,10 @@
       "store": "El Paseo Village"
     },
     "Fashion Island|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-16 07:31 UTC",
+      "since": "2026-12-17 06:22 UTC",
       "store": "Fashion Island"
     },
     "Fashion Island|MK1H4LL/A": {
@@ -101,7 +101,7 @@
     },
     "Promenade Temecula|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-16 07:31 UTC",
       "store": "Promenade Temecula"
@@ -129,7 +129,7 @@
     },
     "UTC|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-16 07:31 UTC",
       "store": "UTC"
