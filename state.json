@@ -114,10 +114,10 @@
       "store": "Promenade Temecula"
     },
     "South Coast Plaza|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-09 05:01 UTC",
+      "since": "2026-12-18 18:48 UTC",
       "store": "South Coast Plaza"
     },
     "South Coast Plaza|MK1H4LL/A": {
@@ -128,10 +128,10 @@
       "store": "South Coast Plaza"
     },
     "UTC|MK1F4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-16 07:31 UTC",
+      "since": "2026-12-18 18:48 UTC",
       "store": "UTC"
     },
     "UTC|MK1H4LL/A": {
