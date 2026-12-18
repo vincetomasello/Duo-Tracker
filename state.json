@@ -16,10 +16,10 @@
       "store": "Carlsbad"
     },
     "El Paseo Village|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-10 07:58 UTC",
+      "since": "2026-12-18 22:30 UTC",
       "store": "El Paseo Village"
     },
     "El Paseo Village|MK1H4LL/A": {
@@ -72,10 +72,10 @@
       "store": "Irvine Spectrum Center"
     },
     "Mission Viejo|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-04 22:48 UTC",
+      "since": "2026-12-18 22:30 UTC",
       "store": "Mission Viejo"
     },
     "Mission Viejo|MK1H4LL/A": {
@@ -86,17 +86,17 @@
       "store": "Mission Viejo"
     },
     "Otay Ranch|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-08 08:15 UTC",
+      "since": "2026-12-18 22:30 UTC",
       "store": "Otay Ranch"
     },
     "Otay Ranch|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-08 20:34 UTC",
+      "since": "2026-12-18 22:30 UTC",
       "store": "Otay Ranch"
     },
     "Promenade Temecula|MK1F4LL/A": {
