@@ -9,24 +9,24 @@
       "store": "Carlsbad"
     },
     "Carlsbad|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-09 18:50 UTC",
+      "since": "2026-12-20 02:10 UTC",
       "store": "Carlsbad"
     },
     "El Paseo Village|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-18 22:30 UTC",
       "store": "El Paseo Village"
     },
     "El Paseo Village|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-10 07:58 UTC",
+      "since": "2026-12-20 02:10 UTC",
       "store": "El Paseo Village"
     },
     "Fashion Island|MK1F4LL/A": {
@@ -79,10 +79,10 @@
       "store": "Mission Viejo"
     },
     "Mission Viejo|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-11-02 22:52 UTC",
+      "since": "2026-12-20 02:10 UTC",
       "store": "Mission Viejo"
     },
     "Otay Ranch|MK1F4LL/A": {
@@ -128,17 +128,17 @@
       "store": "South Coast Plaza"
     },
     "UTC|MK1F4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
-      "since": "2026-12-19 23:25 UTC",
+      "since": "2026-12-20 02:10 UTC",
       "store": "UTC"
     },
     "UTC|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-19 23:25 UTC",
+      "since": "2026-12-20 02:10 UTC",
       "store": "UTC"
     }
   }
