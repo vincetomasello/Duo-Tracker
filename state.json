@@ -79,10 +79,10 @@
       "store": "Mission Viejo"
     },
     "Mission Viejo|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-20 02:10 UTC",
+      "since": "2026-12-20 18:48 UTC",
       "store": "Mission Viejo"
     },
     "Otay Ranch|MK1F4LL/A": {
