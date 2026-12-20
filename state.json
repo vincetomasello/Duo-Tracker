@@ -65,10 +65,10 @@
       "store": "Irvine Spectrum Center"
     },
     "Irvine Spectrum Center|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-19 23:25 UTC",
+      "since": "2026-12-20 21:58 UTC",
       "store": "Irvine Spectrum Center"
     },
     "Mission Viejo|MK1F4LL/A": {
