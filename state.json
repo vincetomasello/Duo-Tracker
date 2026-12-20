@@ -17,14 +17,14 @@
     },
     "El Paseo Village|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-18 22:30 UTC",
       "store": "El Paseo Village"
     },
     "El Paseo Village|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Tomorrow",
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-20 02:10 UTC",
       "store": "El Paseo Village"
@@ -135,10 +135,10 @@
       "store": "UTC"
     },
     "UTC|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-20 02:10 UTC",
+      "since": "2026-12-20 08:11 UTC",
       "store": "UTC"
     }
   }
