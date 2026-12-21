@@ -3,14 +3,14 @@
   "stores": {
     "Carlsbad|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-19 01:36 UTC",
       "store": "Carlsbad"
     },
     "Carlsbad|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-20 02:10 UTC",
       "store": "Carlsbad"
@@ -87,28 +87,28 @@
     },
     "Otay Ranch|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-18 22:30 UTC",
       "store": "Otay Ranch"
     },
     "Otay Ranch|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-18 22:30 UTC",
       "store": "Otay Ranch"
     },
     "Promenade Temecula|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-16 07:31 UTC",
       "store": "Promenade Temecula"
     },
     "Promenade Temecula|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-19 23:25 UTC",
       "store": "Promenade Temecula"
