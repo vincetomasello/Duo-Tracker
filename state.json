@@ -17,14 +17,14 @@
     },
     "El Paseo Village|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-18 22:30 UTC",
       "store": "El Paseo Village"
     },
     "El Paseo Village|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-20 02:10 UTC",
       "store": "El Paseo Village"
@@ -65,10 +65,10 @@
       "store": "Irvine Spectrum Center"
     },
     "Irvine Spectrum Center|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-20 21:58 UTC",
+      "since": "2026-12-24 02:35 UTC",
       "store": "Irvine Spectrum Center"
     },
     "Mission Viejo|MK1F4LL/A": {
@@ -101,14 +101,14 @@
     },
     "Promenade Temecula|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-21 23:27 UTC",
       "store": "Promenade Temecula"
     },
     "Promenade Temecula|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-19 23:25 UTC",
       "store": "Promenade Temecula"
