@@ -9,10 +9,10 @@
       "store": "Carlsbad"
     },
     "Carlsbad|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-25 01:45 UTC",
+      "since": "2026-12-26 22:33 UTC",
       "store": "Carlsbad"
     },
     "El Paseo Village|MK1F4LL/A": {
@@ -37,10 +37,10 @@
       "store": "Fashion Island"
     },
     "Fashion Island|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Today",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-25 01:45 UTC",
+      "since": "2026-12-26 22:33 UTC",
       "store": "Fashion Island"
     },
     "Fashion Valley|MK1F4LL/A": {
