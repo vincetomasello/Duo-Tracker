@@ -135,10 +135,10 @@
       "store": "UTC"
     },
     "UTC|MK1H4LL/A": {
-      "available": false,
-      "detail": "Currently unavailable",
+      "available": true,
+      "detail": "Available Today",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-29 04:01 UTC",
+      "since": "2026-12-29 20:13 UTC",
       "store": "UTC"
     }
   }
