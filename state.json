@@ -45,14 +45,14 @@
     },
     "Fashion Valley|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-19 20:30 UTC",
       "store": "Fashion Valley"
     },
     "Fashion Valley|MK1H4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 512GB",
       "since": "2026-12-19 20:30 UTC",
       "store": "Fashion Valley"
@@ -79,10 +79,10 @@
       "store": "Mission Viejo"
     },
     "Mission Viejo|MK1H4LL/A": {
-      "available": true,
-      "detail": "Available Tomorrow",
+      "available": false,
+      "detail": "Currently unavailable",
       "item": "iPhone Duo Night Sky 512GB",
-      "since": "2026-12-30 01:22 UTC",
+      "since": "2027-01-02 07:08 UTC",
       "store": "Mission Viejo"
     },
     "Otay Ranch|MK1F4LL/A": {
@@ -129,7 +129,7 @@
     },
     "UTC|MK1F4LL/A": {
       "available": true,
-      "detail": "Available Today",
+      "detail": "Available Tomorrow",
       "item": "iPhone Duo Night Sky 256GB",
       "since": "2026-12-24 21:33 UTC",
       "store": "UTC"
